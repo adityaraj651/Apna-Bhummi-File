@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-land",
+      "description": "Aerial view of a lush green agricultural field",
+      "imageUrl": "https://picsum.photos/seed/land1/1920/1080",
+      "imageHint": "aerial field"
+    },
+    {
+      "id": "residential-plot",
+      "description": "Clean demarcated residential plot under a blue sky",
+      "imageUrl": "https://picsum.photos/seed/land2/800/600",
+      "imageHint": "residential plot"
+    },
+    {
+      "id": "agricultural-land",
+      "description": "Vast fertile farmland with a mountain backdrop",
+      "imageUrl": "https://picsum.photos/seed/land3/800/600",
+      "imageHint": "farmland"
+    },
+    {
+      "id": "commercial-site",
+      "description": "Strategic land plot near a busy highway",
+      "imageUrl": "https://picsum.photos/seed/land4/800/600",
+      "imageHint": "commercial land"
+    },
+    {
+      "id": "industrial-plot",
+      "description": "Large flat industrial plot for factory construction",
+      "imageUrl": "https://picsum.photos/seed/land5/800/600",
+      "imageHint": "industrial zone"
+    },
+    {
+      "id": "sunset-land",
+      "description": "Beautiful sunset over an open valley",
+      "imageUrl": "https://picsum.photos/seed/land6/800/600",
+      "imageHint": "valley sunset"
+    }
+  ]
 }
